@@ -29,4 +29,5 @@ Antonio Alarcon Figueroa 22580095
 Castro Morales Joaquin Mauricio 21580016
 Bryan Caleb Martinez Cavazos 22580076
 Marco Antonio Flores Hernandez 22580045 olaprofe
-Elsy Dayany Hernandez Guerrero 22580138 holii
+
+Nahum Alberto Lopez Cavazos 22580060
